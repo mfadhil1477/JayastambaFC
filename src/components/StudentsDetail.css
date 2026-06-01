@@ -1,0 +1,213 @@
+.detail-page {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 100px 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.detail-card {
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+    background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.detail-header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 15px;
+}
+
+.detail-header h1 {
+  color: var(--sky);
+}
+
+.detail-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.detail-left {
+  flex: 1;
+}
+
+.detail-right {
+  width: 220px;
+}
+
+.photo-box {
+  width: 200px;
+  height: 240px;
+  border: 3px solid var(--sky);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg3);
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.label {
+  font-weight: 700;
+  color: var(--sky2);
+}
+
+.value {
+  color: var(--text2);
+}
+
+.home-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: var(--sky);
+  color: var(--sky2);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+  .detail-content {
+    gap: 25px;
+  }
+
+  .detail-right {
+    width: 180px;
+  }
+
+  .photo-box {
+    width: 180px;
+    height: 220px;
+  }
+
+  .detail-item {
+    grid-template-columns: 140px 1fr;
+  }
+}
+
+/* HP */
+@media screen and (max-width: 768px) {
+  .detail-page {
+    padding: 80px 15px;
+  }
+
+  .detail-card {
+    padding: 20px;
+  }
+
+  .detail-content {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .detail-right {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .photo-box {
+    width: 180px;
+    height: 220px;
+  }
+
+  .detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .label {
+    font-size: 14px;
+    width: 120px;
+    min-width: 120px;
+    font-weight: 600;
+  }
+
+  .value {
+    flex: 1;
+    font-size: 14px;
+    word-break: break-word;
+  }
+
+  .detail-header h1 {
+    font-size: 24px;
+  }
+}
+.preview-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: var(--sky);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;}
+
+/* HP Kecil */
+@media screen and (max-width: 480px) {
+  .detail-page {
+    padding: 70px 10px;
+  }
+
+  .detail-card {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .detail-header h1 {
+    font-size: 20px;
+  }
+
+  .photo-box {
+    width: 140px;
+    height: 180px;
+  }
+
+.detail-item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+  .label {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .value {
+    font-size: 13px;
+    word-break: break-word;
+  }
+
+  .back-btn {
+    font-size: 14px;
+  }
+}

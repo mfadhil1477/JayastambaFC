@@ -1,0 +1,106 @@
+.schedule {
+  padding: 80px 0;
+  background: var(--bg3);
+  color: var(--text);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background-color: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.schedule-table thead {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.schedule-table th {
+  padding: 20px;
+  text-align: left;
+  font-weight: 600;
+  border: none;
+  background: var(--sky4);
+  color: var(--sky2);
+}
+
+.schedule-table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.3s ease;
+}
+
+.schedule-table tbody tr:hover {
+  background-color: var(--background-color);
+}
+
+.schedule-table td {
+  padding: 18px 20px;
+  color: var(--text-color);
+   border-color: var(--border);
+}
+
+.schedule-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .schedule {
+    padding: 60px 0;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    padding: 15px 12px;
+    font-size: 0.9rem;
+  }
+
+  .schedule-table th {
+    padding: 15px 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .schedule {
+    padding: 40px 0;
+  }
+
+  .table-wrapper {
+    overflow-x: auto;
+  }
+
+  .schedule-table {
+    font-size: 0.85rem;
+    min-width: 600px;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    padding: 12px 8px;
+  }
+
+  .schedule-table th {
+    font-size: 0.8rem;
+  }
+}
+
+/* Responsif untuk sangat kecil */
+@media (max-width: 360px) {
+  .schedule-table {
+    min-width: 500px;
+    font-size: 0.75rem;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    padding: 10px 6px;
+  }
+}

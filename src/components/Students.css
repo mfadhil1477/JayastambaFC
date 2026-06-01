@@ -1,0 +1,118 @@
+.age-group {
+  margin-bottom: 30px;
+}
+
+.age-title {
+  background: var(--sky);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.student-list {
+  font-size: 16px;
+  list-style: none;
+  padding: 0;
+  color: white;
+}
+
+.student-item {
+  padding: 10px 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+.student-link {
+  text-decoration: none;
+  color: var(--text2);
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.student-link:hover {
+  color: var(--sky2);
+  padding-left: 8px;
+  transition: all 0.3s ease;
+}
+
+.home-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: var(--sky);
+  color: white !important;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.home-btn:hover {
+  color: white !important;
+  opacity: 0.9;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 768px) {
+  .age-group {
+    margin-bottom: 25px;
+  }
+
+  .age-title {
+    padding: 12px;
+    font-size: 18px;
+  }
+
+  .student-item {
+    padding: 12px;
+  }
+
+  .student-link {
+    font-size: 15px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 576px) {
+  .age-group {
+    margin-bottom: 20px;
+  }
+
+  .age-title {
+    font-size: 16px;
+    padding: 10px 12px;
+    border-radius: 6px;
+  }
+
+  .student-item {
+    padding: 10px;
+  }
+
+  .student-link {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================
+   MOBILE KECIL
+========================= */
+@media (max-width: 400px) {
+  .age-title {
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .student-item {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .student-link {
+    font-size: 14px;
+  }
+}
